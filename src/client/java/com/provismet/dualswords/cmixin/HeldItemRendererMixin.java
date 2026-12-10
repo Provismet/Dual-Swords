@@ -26,9 +26,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(FirstPersonHandsAndItemsRenderer.class)
 public abstract class HeldItemRendererMixin {
     @Shadow protected abstract void applyItemArmTransform (PoseStack matrices, HumanoidArm arm, float equipProgress);
-    @Shadow protected abstract void swingArm (float swingProgress, PoseStack matrices, int armX, HumanoidArm arm);
-
-    @Shadow protected abstract void applyItemArmAttackTransform (PoseStack matrices, HumanoidArm arm, float swingProgress);
 
     @Unique
     private void applyParryOffset (PoseStack matrices, HumanoidArm arm, float equipProgress) {
